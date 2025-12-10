@@ -1,2 +1,4 @@
 # dsa-python-solution
-author omkar
+author omkar kolvekar
+<br>
+shrinidhi
